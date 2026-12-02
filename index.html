@@ -1,24 +1,42 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Personal portfolio of Tanvir Ahamed Raju, Software Engineering student at Daffodil International University.">
+
   <title>Tanvir Ahamed Raju | Software Engineering Student</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/k23webagency/animations-lib@v1.2.0/animations.css">
+
   <script src="script.js" defer></script>
 </head>
+
 <body>
+
+  <!-- HEADER -->
   <header class="site-header">
     <nav class="nav container" aria-label="Main navigation">
-      <a class="brand" href="#home" aria-label="Tanvir Raju home"><span class="brand-mark">TR</span><span>Tanvir<span class="brand-dot">.</span></span></a>
-      <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-links">
+
+      <a class="brand" href="#home" aria-label="Tanvir Raju home">
+        <span class="brand-mark">TR</span>
+        <span>Tanvir<span class="brand-dot">.</span></span>
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-links">
         <span></span><span></span><span></span>
       </button>
+
       <ul class="nav-links" id="nav-links">
         <li><a href="#home" class="nav-link active">Home</a></li>
         <li><a href="#about" class="nav-link">About</a></li>
@@ -26,131 +44,448 @@
         <li><a href="#projects" class="nav-link">Projects</a></li>
         <li><a href="#contact" class="nav-link nav-contact">Contact Me <span aria-hidden="true">↗</span></a></li>
       </ul>
+
     </nav>
   </header>
 
   <main>
+
+    <!-- HOME SECTION -->
     <section class="hero section" id="home">
+
       <div class="container hero-grid">
+
         <div class="hero-copy">
-          <div class="availability" data-animate="fade-up"><span class="status-dot"></span> SOFTWARE ENGINEERING STUDENT</div>
+
+          <div class="availability" data-animate="fade-up">
+            <span class="status-dot"></span>
+            SOFTWARE ENGINEERING STUDENT
+          </div>
+
           <p class="eyebrow" data-animate="fade-up">HELLO, I'M</p>
-          <h1 data-animate="fade-up">Tanvir Ahamed<br><span class="gradient-text">Raju.</span></h1>
-          <p class="hero-description" data-animate="fade-up">I’m a Software Engineering student who enjoys building useful software, exploring technology, and turning ideas into practical solutions.</p>
+
+          <h1 data-animate="fade-up">
+            Tanvir Ahamed<br>
+            <span class="gradient-text">Raju.</span>
+          </h1>
+
+          <p class="hero-description" data-animate="fade-up">
+            I’m a Software Engineering student who enjoys building useful software, exploring technology, and turning ideas into practical solutions.
+          </p>
+
           <div class="hero-actions" data-animate="fade-up">
-            <a class="button button-primary" href="#projects">Explore My Work <span aria-hidden="true">↗</span></a>
-            <a class="button button-outline" href="#contact">Get In Touch</a>
+            <a class="button button-primary" href="#projects">
+              Explore My Work <span aria-hidden="true">↗</span>
+            </a>
+
+            <a class="button button-outline" href="#contact">
+              Get In Touch
+            </a>
           </div>
+
           <div class="hero-meta">
-            <div><span class="meta-label">UNIVERSITY</span><strong>Daffodil International University</strong></div>
-            <div><span class="meta-label">LOCATION</span><strong>Dhaka, Bangladesh</strong></div>
+            <div>
+              <span class="meta-label">UNIVERSITY</span>
+              <strong>Daffodil International University</strong>
+            </div>
+
+            <div>
+              <span class="meta-label">LOCATION</span>
+              <strong>Dhaka, Bangladesh</strong>
+            </div>
           </div>
+
         </div>
+
+        <!-- PROFILE CARD -->
         <div class="hero-visual">
+
           <div class="visual-glow"></div>
+
           <div class="profile-card" data-animate="fade-up">
-            <div class="profile-top"><span>PERSONAL PORTFOLIO</span><span class="profile-dots">● ● ●</span></div>
-            <div class="avatar"><img src="images/profile.webp" alt="Tanvir Ahamed Raju standing on a university campus"></div>
+
+            <div class="profile-top">
+              <span>PERSONAL PORTFOLIO</span>
+              <span class="profile-dots">● ● ●</span>
+            </div>
+
+            <!-- FIXED PROFILE IMAGE PATH -->
+            <div class="avatar">
+              <img
+                src="./profile.webp"
+                alt="Tanvir Ahamed Raju"
+                class="profile-img"
+              >
+            </div>
+
             <h2>Tanvir Ahamed Raju</h2>
+
             <p>Software Engineering Student</p>
+
             <div class="profile-divider"></div>
-            <div class="profile-info"><span>STUDENT ID</span><strong>251-35-255</strong></div>
-            <div class="profile-info"><span>UNIVERSITY</span><strong>Daffodil International University</strong></div>
-            <div class="profile-tags"><span>Problem Solving</span><span>Development</span><span>Learning</span></div>
+
+            <div class="profile-info">
+              <span>STUDENT ID</span>
+              <strong>251-35-255</strong>
+            </div>
+
+            <div class="profile-info">
+              <span>UNIVERSITY</span>
+              <strong>Daffodil International University</strong>
+            </div>
+
+            <div class="profile-tags">
+              <span>Problem Solving</span>
+              <span>Development</span>
+              <span>Learning</span>
+            </div>
+
           </div>
-          <div class="floating-chip chip-code"><span>&lt;/&gt;</span> Clean Code</div>
-          <div class="floating-chip chip-java"><span>✦</span> Keep Learning</div>
+
+          <div class="floating-chip chip-code">
+            <span>&lt;/&gt;</span> Clean Code
+          </div>
+
+          <div class="floating-chip chip-java">
+            <span>✦</span> Keep Learning
+          </div>
+
         </div>
+
       </div>
-      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+
+      <a class="scroll-cue" href="#about">
+        <span></span> SCROLL TO EXPLORE
+      </a>
+
     </section>
 
+    <!-- ABOUT SECTION -->
     <section class="section about-section" id="about">
+
       <div class="container">
-        <div class="section-heading"><p class="eyebrow">GET TO KNOW ME</p><h2>About <span class="gradient-text">Me</span></h2></div>
+
+        <div class="section-heading">
+          <p class="eyebrow">GET TO KNOW ME</p>
+          <h2>About <span class="gradient-text">Me</span></h2>
+        </div>
+
         <div class="about-grid">
-          <div class="about-intro" data-animate="fade-up"><span class="large-quote">“</span><h3>Learning today, building tomorrow, and innovating for the future.</h3><p class="muted">A little about my journey and what drives me.</p></div>
+
+          <div class="about-intro" data-animate="fade-up">
+            <span class="large-quote">“</span>
+            <h3>Learning today, building tomorrow, and innovating for the future.</h3>
+            <p class="muted">A little about my journey and what drives me.</p>
+          </div>
+
           <div class="about-content" data-animate="fade-up">
-            <p>Hello! I'm a passionate Software Engineering student with a strong interest in software development, programming, and modern technology. I enjoy exploring new technologies, solving problems, and turning creative ideas into practical software solutions.</p>
-            <p>I have a growing foundation in programming and database management, with experience in Java, MySQL, HTML, CSS, and JavaScript. I am continuously improving my technical skills by working on academic and personal projects.</p>
-            <p>My goal is to become a skilled software engineer who can build innovative, efficient, and user-friendly applications. I believe in continuous learning, creativity, and writing clean, maintainable code.</p>
-            <div class="education-card"><div class="education-icon">⌂</div><div><span class="meta-label">EDUCATION</span><strong>Daffodil International University</strong><p>Department of Software Engineering · Student ID: 251-35-255</p></div></div>
+
+            <p>
+              Hello! I'm a passionate Software Engineering student with a strong interest in software development, programming, and modern technology. I enjoy exploring new technologies, solving problems, and turning creative ideas into practical software solutions.
+            </p>
+
+            <p>
+              I have a growing foundation in programming and database management, with experience in Java, MySQL, HTML, CSS, and JavaScript. I am continuously improving my technical skills by working on academic and personal projects.
+            </p>
+
+            <p>
+              My goal is to become a skilled software engineer who can build innovative, efficient, and user-friendly applications. I believe in continuous learning, creativity, and writing clean, maintainable code.
+            </p>
+
+            <div class="education-card">
+              <div class="education-icon">⌂</div>
+
+              <div>
+                <span class="meta-label">EDUCATION</span>
+                <strong>Daffodil International University</strong>
+                <p>Department of Software Engineering · Student ID: 251-35-255</p>
+              </div>
+            </div>
+
           </div>
+
         </div>
+
       </div>
+
     </section>
 
+    <!-- SKILLS SECTION -->
     <section class="section skills-section" id="skills">
+
       <div class="container">
-        <div class="section-heading"><p class="eyebrow">WHAT I WORK WITH</p><h2>Technical <span class="gradient-text">Skills</span></h2><p class="section-subtitle">Technologies I have learned and continue to develop my skills in.</p></div>
+
+        <div class="section-heading">
+          <p class="eyebrow">WHAT I WORK WITH</p>
+          <h2>Technical <span class="gradient-text">Skills</span></h2>
+          <p class="section-subtitle">
+            Technologies I have learned and continue to develop my skills in.
+          </p>
+        </div>
+
         <div class="skills-grid">
-          <article class="skill-card" data-animate="fade-up"><div class="skill-icon html-icon">5</div><h3>HTML</h3><p>Web page structure</p></article>
-          <article class="skill-card" data-animate="fade-up"><div class="skill-icon css-icon">✳</div><h3>CSS</h3><p>Styling and layouts</p></article>
-          <article class="skill-card" data-animate="fade-up"><div class="skill-icon js-icon">JS</div><h3>JavaScript</h3><p>Interactive web pages</p></article>
-          <article class="skill-card" data-animate="fade-up"><div class="skill-icon java-icon">☕</div><h3>Java</h3><p>Programming fundamentals</p></article>
-          <article class="skill-card" data-animate="fade-up"><div class="skill-icon db-icon">▤</div><h3>MySQL</h3><p>Database management</p></article>
+
+          <article class="skill-card" data-animate="fade-up">
+            <div class="skill-icon html-icon">5</div>
+            <h3>HTML</h3>
+            <p>Web page structure</p>
+          </article>
+
+          <article class="skill-card" data-animate="fade-up">
+            <div class="skill-icon css-icon">✳</div>
+            <h3>CSS</h3>
+            <p>Styling and layouts</p>
+          </article>
+
+          <article class="skill-card" data-animate="fade-up">
+            <div class="skill-icon js-icon">JS</div>
+            <h3>JavaScript</h3>
+            <p>Interactive web pages</p>
+          </article>
+
+          <article class="skill-card" data-animate="fade-up">
+            <div class="skill-icon java-icon">☕</div>
+            <h3>Java</h3>
+            <p>Programming fundamentals</p>
+          </article>
+
+          <article class="skill-card" data-animate="fade-up">
+            <div class="skill-icon db-icon">▤</div>
+            <h3>MySQL</h3>
+            <p>Database management</p>
+          </article>
+
         </div>
+
       </div>
+
     </section>
 
+    <!-- PROJECTS SECTION -->
     <section class="section projects-section" id="projects">
+
       <div class="container">
-        <div class="section-heading"><p class="eyebrow">SOME THINGS I'VE WORKED ON</p><h2>Featured <span class="gradient-text">Projects</span></h2><p class="section-subtitle">Academic and personal project work that reflects my learning journey.</p></div>
-        <div class="projects-grid">
-          <article class="project-card" data-animate="fade-up"><div class="project-art art-bank"><span class="art-symbol">▤</span><span class="art-caption">01 / SOFTWARE</span></div><div class="project-body"><div class="project-type">SOFTWARE DEVELOPMENT</div><h3>Banking Management System</h3><p>A project focused on applying programming and database concepts to a banking management system.</p><div class="project-tags"><span>Java</span><span>MySQL</span></div></div></article>
-          <article class="project-card" data-animate="fade-up"><div class="project-art art-clean"><span class="art-symbol">⌁</span><span class="art-caption">02 / ROBOTICS</span></div><div class="project-body"><div class="project-type">ROBOTICS SIMULATION</div><h3>CleanX Cleaning Robot Simulation</h3><p>An autonomous cleaning-agent simulation concept for navigating and covering a lab environment.</p><div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div></article>
-          <article class="project-card" data-animate="fade-up"><div class="project-art art-engine"><span class="art-symbol">⚙</span><span class="art-caption">03 / 3D EXPLORER</span></div><div class="project-body"><div class="project-type">3D ENGINEERING</div><h3>3D Four-Cylinder Engine Explorer</h3><p>An interactive 3D engineering explorer concept for inspecting parts of a four-cylinder engine.</p><div class="project-tags"><span>HTML</span><span>JavaScript</span><span>Three.js</span></div></div></article>
+
+        <div class="section-heading">
+          <p class="eyebrow">SOME THINGS I'VE WORKED ON</p>
+          <h2>Featured <span class="gradient-text">Projects</span></h2>
+          <p class="section-subtitle">
+            Academic and personal project work that reflects my learning journey.
+          </p>
         </div>
-        <p class="projects-note">Project descriptions are brief summaries. Add individual repository links when you publish the projects on GitHub.</p>
+
+        <div class="projects-grid">
+
+          <article class="project-card" data-animate="fade-up">
+            <div class="project-art art-bank">
+              <span class="art-symbol">▤</span>
+              <span class="art-caption">01 / SOFTWARE</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-type">SOFTWARE DEVELOPMENT</div>
+              <h3>Banking Management System</h3>
+              <p>
+                A project focused on applying programming and database concepts to a banking management system.
+              </p>
+              <div class="project-tags">
+                <span>Java</span>
+                <span>MySQL</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-animate="fade-up">
+            <div class="project-art art-clean">
+              <span class="art-symbol">⌁</span>
+              <span class="art-caption">02 / ROBOTICS</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-type">ROBOTICS SIMULATION</div>
+              <h3>CleanX Cleaning Robot Simulation</h3>
+              <p>
+                An autonomous cleaning-agent simulation concept for navigating and covering a lab environment.
+              </p>
+              <div class="project-tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-animate="fade-up">
+            <div class="project-art art-engine">
+              <span class="art-symbol">⚙</span>
+              <span class="art-caption">03 / 3D EXPLORER</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-type">3D ENGINEERING</div>
+              <h3>3D Four-Cylinder Engine Explorer</h3>
+              <p>
+                An interactive 3D engineering explorer concept for inspecting parts of a four-cylinder engine.
+              </p>
+              <div class="project-tags">
+                <span>HTML</span>
+                <span>JavaScript</span>
+                <span>Three.js</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <p class="projects-note">
+          Project descriptions are brief summaries. Add individual repository links when you publish the projects on GitHub.
+        </p>
+
       </div>
+
     </section>
 
+    <!-- CONTACT SECTION -->
     <section class="section contact-section" id="contact">
+
       <div class="container">
-        <div class="section-heading"><p class="eyebrow">LET'S CONNECT</p><h2>Get In <span class="gradient-text">Touch</span></h2><p class="section-subtitle">Have a question, an idea, or an opportunity? Send me a message.</p></div>
+
+        <div class="section-heading">
+          <p class="eyebrow">LET'S CONNECT</p>
+          <h2>Get In <span class="gradient-text">Touch</span></h2>
+          <p class="section-subtitle">
+            Have a question, an idea, or an opportunity? Send me a message.
+          </p>
+        </div>
+
         <div class="contact-grid">
+
           <div class="contact-details" data-animate="fade-up">
-            <h3>Let's start a conversation.</h3><p class="muted">I’d be happy to hear from you. Fill out the form and I’ll get back to you through email.</p>
-            <a class="contact-item" href="mailto:251-35-255@diu.edu.bd"><span class="contact-icon">✉</span><span><small>EMAIL</small><strong>251-35-255@diu.edu.bd</strong></span></a>
-            <div class="contact-item"><span class="contact-icon">⌖</span><span><small>LOCATION</small><strong>Dhaka, Bangladesh</strong></span></div>
-            <div class="social-links"><a href="https://github.com/raju116" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/tanvirraju/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div>
+
+            <h3>Let's start a conversation.</h3>
+
+            <p class="muted">
+              I’d be happy to hear from you. Fill out the form and I’ll get back to you through email.
+            </p>
+
+            <a class="contact-item" href="mailto:251-35-255@diu.edu.bd">
+              <span class="contact-icon">✉</span>
+              <span>
+                <small>EMAIL</small>
+                <strong>251-35-255@diu.edu.bd</strong>
+              </span>
+            </a>
+
+            <div class="contact-item">
+              <span class="contact-icon">⌖</span>
+              <span>
+                <small>LOCATION</small>
+                <strong>Dhaka, Bangladesh</strong>
+              </span>
+            </div>
+
+            <div class="social-links">
+              <a href="https://github.com/raju116" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              <a href="https://www.linkedin.com/in/tanvirraju/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            </div>
+
           </div>
-          <form data-animate="fade-up" class="contact-form" id="contact-form" action="https://formsubmit.co/ajax/251-35-255@diu.edu.bd" method="POST">
+
+          <form data-animate="fade-up"
+            class="contact-form"
+            id="contact-form"
+            action="https://formsubmit.co/ajax/251-35-255@diu.edu.bd"
+            method="POST">
+
             <input type="hidden" name="_subject" value="New message from your portfolio website">
             <input type="hidden" name="_template" value="table">
-            <div class="form-row"><label for="name">Your Name</label><input type="text" id="name" name="name" placeholder="Enter your name" required minlength="2"></div>
-            <div class="form-row"><label for="email">Email Address</label><input type="email" id="email" name="email" placeholder="Enter your email address" required></div>
-            <div class="form-row"><label for="message">Your Message</label><textarea id="message" name="message" rows="5" placeholder="Write your message here..." required minlength="5"></textarea></div>
-            <button class="button button-primary submit-button" id="submit-button" type="submit">Send Message <span aria-hidden="true">↗</span></button>
+
+            <div class="form-row">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name"
+                placeholder="Enter your name" required minlength="2">
+            </div>
+
+            <div class="form-row">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email"
+                placeholder="Enter your email address" required>
+            </div>
+
+            <div class="form-row">
+              <label for="message">Your Message</label>
+              <textarea id="message" name="message" rows="5"
+                placeholder="Write your message here..." required minlength="5"></textarea>
+            </div>
+
+            <button class="button button-primary submit-button"
+              id="submit-button" type="submit">
+              Send Message <span aria-hidden="true">↗</span>
+            </button>
+
             <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
-            <p class="form-note">Your message will be sent using FormSubmit. First-time use requires email activation.</p>
+
+            <p class="form-note">
+              Your message will be sent using FormSubmit. First-time use requires email activation.
+            </p>
+
           </form>
+
         </div>
+
       </div>
+
     </section>
+
   </main>
 
-  <footer class="footer"><div class="container footer-inner"><a class="brand" href="#home"><span class="brand-mark">TR</span><span>Tanvir<span class="brand-dot">.</span></span></a><p>Designed & built by Tanvir Ahamed Raju</p><a href="#home" class="back-top">Back to top ↑</a></div><div class="container copyright">© <span id="year"></span> Tanvir Ahamed Raju. All rights reserved.</div></footer>
+  <!-- FOOTER -->
+  <footer class="footer">
 
-  <!-- Animaster dependencies: load in this order -->
+    <div class="container footer-inner">
+
+      <a class="brand" href="#home">
+        <span class="brand-mark">TR</span>
+        <span>Tanvir<span class="brand-dot">.</span></span>
+      </a>
+
+      <p>Designed & built by Tanvir Ahamed Raju</p>
+
+      <a href="#home" class="back-top">Back to top ↑</a>
+
+    </div>
+
+    <div class="container copyright">
+      © <span id="year"></span> Tanvir Ahamed Raju. All rights reserved.
+    </div>
+
+  </footer>
+
+  <!-- ANIMATION LIBRARIES -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
   <script src="https://unpkg.com/split-type"></script>
+
   <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+
   <script src="https://cdnjs.cloudflare.com/ajax/libs/matter-js/0.19.0/matter.min.js"></script>
+
   <script src="https://cdn.jsdelivr.net/gh/k23webagency/animations-lib@v1.2.0/animations.js"></script>
 
   <script>
-    // Initialize Animaster after its dependencies and page content are ready.
+
     window.addEventListener("load", function () {
+
       const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
       if (window.gsap && window.ScrollTrigger) {
         gsap.registerPlugin(ScrollTrigger);
       }
 
-      // Smooth scrolling, disabled when the visitor prefers reduced motion.
       if (!reduceMotion && window.Lenis && window.gsap && window.ScrollTrigger) {
+
         const lenis = new Lenis({
           duration: 1.2,
           easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
@@ -164,20 +499,22 @@
         });
 
         lenis.on("scroll", ScrollTrigger.update);
+
         gsap.ticker.add((time) => lenis.raf(time * 1000));
+
         gsap.ticker.lagSmoothing(0);
       }
 
-      // Run Animaster scroll effects unless reduced motion is requested.
       if (!reduceMotion && typeof initAnimations === "function") {
         initAnimations();
       }
 
-      // This portfolio does not use Matter.js physics; no initPhysics() call is needed.
       if (window.ScrollTrigger) {
         ScrollTrigger.refresh();
       }
+
     });
+
   </script>
 
 </body>
